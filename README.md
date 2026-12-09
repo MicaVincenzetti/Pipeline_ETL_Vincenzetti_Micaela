@@ -1,1 +1,0 @@
-# Pipeline_ETL_Vincenzetti_Micaela
